@@ -1,0 +1,28 @@
+name: Altair compatibility
+
+on:
+  push:
+    branches: [altair/v0.24.0]
+  pull_request:
+    branches: [altair/v0.24.0]
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Crystal
+        uses: crystal-lang/install-crystal@v1
+      - name: Install shards
+        run: shards install
+      - name: Format check
+        run: crystal tool format --check src spec
+      - name: Specs
+        run: crystal spec

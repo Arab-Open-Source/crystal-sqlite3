@@ -3,8 +3,8 @@ version: 0.24.0
 
 dependencies:
   db:
-    github: crystal-lang/crystal-db
-    version: ~> 0.15.0
+    github: HMH-3080/crystal-db
+    commit: 6adf6ffaa948999a93bc95fdddf300b8426eaf0e
 
 authors:
   - Ary Borenszweig <aborenszweig@manas.tech>

@@ -4,7 +4,7 @@ version: 0.24.0
 dependencies:
   db:
     github: Arab-Open-Source/crystal-db
-    commit: e4de09060c0426d88c8de9c806a1c43ed3564ea6
+    commit: 161794a6c9c3ead9b7799b0cdd5d385fae3bb9c4
 
 authors:
   - Ary Borenszweig <aborenszweig@manas.tech>
